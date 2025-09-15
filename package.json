@@ -1,0 +1,15 @@
+{
+  "name": "hdii",
+  "version": "1.0.0",
+  "description": "Holistic Development Index Initiative",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": ["HDI", "development", "express", "heroku"],
+  "author": "Vangara",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
